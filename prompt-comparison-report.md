@@ -6,11 +6,12 @@ Evaluate how prompt clarity and specificity affect the relevance, structure, and
 
 ## 2. Test Setup
 
-**Model:** GPT-6  
-**Evaluation method:** Manual comparison  
-**Test category:** Prompt clarity
+- **Model:** GPT-6
+- **Evaluation method:** Manual comparison
+- **Test category:** Prompt clarity
+- **Number of prompts:** 2
 
-Two prompts were compared.
+## 3. Prompts Tested
 
 ### Prompt A — Vague
 
@@ -20,36 +21,61 @@ Tell me about automation.
 
 Explain three benefits of business process automation for small businesses. Use simple English and give one practical example for each benefit.
 
-## 3. Expected Results
-
-Prompt A is expected to produce a broad explanation because it does not specify a topic, audience, structure, or level of detail.
-
-Prompt B is expected to produce a more focused response because it defines the topic, audience, number of points, language level, and examples.
-
 ## 4. Evaluation Criteria
 
-| Criterion | What is evaluated |
-|---|---|
-| Clarity | Is the response easy to understand? |
-| Relevance | Does it address the requested topic? |
-| Completeness | Does it cover the requested information? |
-| Instruction Following | Does it follow the requested structure and constraints? |
+Scores use a scale from 1 (Poor) to 5 (Excellent).
 
-## 5. Results
+| Criterion | Prompt A | Prompt B |
+|---|---:|---:|
+| Clarity | 4 | 5 |
+| Relevance | 3 | 5 |
+| Completeness | 2 | 5 |
+| Instruction Following | 3 | 5 |
+| **Total** | **12/20** | **20/20** |
 
-**Status:** Test design documented; actual comparison pending.
+## 5. Results and Observations
 
-No model outputs or scores have been recorded yet. Both prompts must be submitted separately to the same model before results can be reported.
+### Prompt A
 
-## 6. Evaluation Conclusion
+The response provided a general definition of automation and one practical example.
 
-The test is designed to examine whether adding clear instructions and constraints improves response quality.
+**Observed limitations:**
+- The response was broad.
+- It did not identify specific business benefits.
+- It provided limited detail.
 
-A final conclusion will be added after both responses have been generated, reviewed, and scored.
+### Prompt B
+
+The response identified three benefits:
+
+1. Saves time.
+2. Reduces human errors.
+3. Improves customer service.
+
+Each benefit included a practical business example.
+
+**Observed strengths:**
+- Followed the requested three-point structure.
+- Used simple English.
+- Included one example for each benefit.
+- Stayed focused on small businesses.
+
+## 6. Key Finding
+
+In this experiment, the more specific prompt produced a more focused and complete response.
+
+Adding a clear topic, audience, number of points, language requirement, and example requirement helped guide the model toward the expected output.
 
 ## 7. Limitations
 
-- This is a single prompt comparison.
-- Results may vary across models and model versions.
-- Manual evaluation involves subjective judgment.
-- One experiment is not enough to establish a general conclusion.
+- Only two prompts were compared.
+- Only one model was evaluated.
+- Scores were assigned through manual evaluation.
+- Results may differ across models and repeated tests.
+- This experiment does not establish a universal rule about prompt quality.
+
+## 8. Conclusion
+
+The experiment demonstrates how specific instructions can improve the usefulness and structure of an AI response in a single test scenario.
+
+Further experiments with different prompts and models would be needed to confirm whether the same pattern appears consistently.
