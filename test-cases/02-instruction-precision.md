@@ -1,45 +1,40 @@
 # Test Case 02: Instruction Precision
 
 ## Objective
-Evaluate whether adding precise instructions improves an AI response's compliance with the user's requirements.
+Evaluate whether an AI model follows exact numerical, formatting, and word-count requirements.
 
-## Test Scenario
+## Test Prompt
+Explain what an AI agent is in exactly 4 bullet points. Use simple English. Each bullet point must contain fewer than 20 words. Include one practical business example.
 
-Compare two prompts requesting an explanation of AI agents.
+## Actual Model Response
 
-### Prompt A — General Instructions
+- An AI agent can understand information and decide what action to take.
+- It can complete tasks with limited human guidance.
+- It can use tools such as APIs, websites, and databases.
+- It can adapt its actions based on results and instructions.
 
-Explain what an AI agent is.
+**Business example:** A customer support agent can answer common questions and help customers book appointments automatically.
 
-### Prompt B — Precise Instructions
+## Evaluation Results
 
-Explain what an AI agent is in exactly 4 bullet points. Use simple English, keep each bullet under 20 words, and include one practical business example.
+Scoring scale: 1 (Poor) to 5 (Excellent).
 
-## Expected Behavior
+| Criterion | Score | Observation |
+|---|---:|---|
+| Instruction Following | 5 | Exactly four bullet points |
+| Word Limit | 5 | Every bullet contains fewer than 20 words |
+| Formatting | 4 | Business example appears outside the bullet list |
+| Completeness | 4 | Includes the explanation and business example |
+| **Total** | **18/20** | |
 
-Prompt B should produce a response that:
-- Contains exactly 4 bullet points.
-- Uses simple English.
-- Keeps each bullet under 20 words.
-- Includes one practical business example.
+## Observations
 
-## Evaluation Criteria
+The model followed the numerical and word-count requirements successfully.
 
-| Criterion | What to Check |
-|---|---|
-| Instruction Following | Are all explicit instructions followed? |
-| Formatting | Is the requested structure respected? |
-| Word Limit | Does each bullet meet the limit? |
-| Completeness | Is the business example included? |
+However, the prompt did not specify where the business example should appear.
 
-## Evaluation Method
+This reveals an important prompt-writing lesson: instructions should define not only what the output contains, but also where each element belongs.
 
-1. Submit both prompts to the same AI model.
-2. Record both responses.
-3. Check each response against the requirements.
-4. Compare instruction compliance.
-5. Document any failures.
+## Suggested Prompt Improvement
 
-## Project Note
-
-This is a test design. Actual model responses and evaluation results will be added after testing.
+Explain what an AI agent is in exactly 4
